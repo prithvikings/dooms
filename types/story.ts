@@ -13,3 +13,4 @@ export type StoryChapter = {
 
   spoilerLevel: "none" | "minor" | "major";
 };
+
